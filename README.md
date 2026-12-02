@@ -79,6 +79,52 @@ python src/plot_hpo.py           # figures 1-4
 python src/plot_final.py         # figures 5-6
 python src/plot_plantdoc.py      # figures 7-8
 python src/deployment_table.py   # results/deployment_summary.csv + figure 9
+
+
+
+## PlantCare AI Web Application
+
+The project includes a web application for plant disease classification.
+
+### Models
+
+The application supports two trained architectures:
+
+- MobileViT-XXS
+- MobileNetV3-Small
+
+Both models classify images into 38 PlantVillage classes.
+
+### Technology Stack
+
+- Frontend: Streamlit
+- Backend: FastAPI
+- Deep Learning: PyTorch and timm
+- Image Processing: Pillow and Torchvision
+
+### Running the Application
+
+1. Install dependencies:
+
+   pip install -r requirements.txt
+
+2. Download the trained model checkpoints from the Kaggle notebook outputs and place them in the `models/` directory.
+
+   - `mobilevit_xxs_final_seed0.pt`
+   - `mobilenetv3_small_100_final_seed1.pt`
+
+3. Start the API:
+
+   python -m uvicorn api:app --reload
+
+4. Start the web application:
+
+   streamlit run app.py
+
+5. Open http://localhost:8501
+
+Note: Model checkpoints are distributed through Kaggle Notebook Outputs and are not stored in this repository.
+
 ```
 
 ## References
@@ -89,4 +135,4 @@ python src/deployment_table.py   # results/deployment_summary.csv + figure 9
 
 ## Team
 
-<!-- Add team members and contributions (e.g. CRediT roles) -->
+Alikhan Zhumabayev, Anel Kadirbekova, Altynay Urkenbay
