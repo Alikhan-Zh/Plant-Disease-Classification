@@ -127,6 +127,17 @@ Note: Model checkpoints are distributed through Kaggle Notebook Outputs and are 
 
 ```
 
+##Links to Kaggle Notebooks
+
+https://www.kaggle.com/code/ajlnkk/bayesian
+https://www.kaggle.com/code/ajlnkk/plantdoc-scratch
+https://www.kaggle.com/code/ajlnkk/plantdoc
+https://www.kaggle.com/code/ajlnkk/mobilenet-hpo
+https://www.kaggle.com/code/ajlnkk/mobilevit-hpo
+https://www.kaggle.com/code/ajlnkk/mobilenet-finetuning
+https://www.kaggle.com/code/ajlnkk/mobilevit-finetuning
+https://www.kaggle.com/code/ajlnkk/mobilenet-seed1
+
 ## References
 
 - Bahaa et al., "A Smart AIoT-Based Mobile Application for Plant Disease Detection and Environment Management in Small-Scale Farms Using MobileViT," *AgriEngineering* 8(1), 11, 2026. https://doi.org/10.3390/agriengineering8010011
