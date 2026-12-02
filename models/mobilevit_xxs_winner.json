@@ -1,0 +1,13 @@
+{
+  "rank": 3,
+  "trial": 12,
+  "macro_f1": 0.9584532841135678,
+  "params": {
+    "lr": 0.0004983491647823785,
+    "weight_decay": 0.0006078408551989326,
+    "batch_size": 32,
+    "dropout": 0.5,
+    "label_smoothing": 0.0,
+    "schedule": "cosine"
+  }
+}

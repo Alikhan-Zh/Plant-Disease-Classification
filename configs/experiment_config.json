@@ -1,0 +1,25 @@
+{
+  "random_seeds": [0, 1, 2],
+  "image_size": 224,
+  "num_classes": 38,
+  "models": {
+    "MobileNetV3-Small": {
+      "architecture": "mobilenetv3_small_100",
+      "parameters_millions": 1.556806
+    },
+    "MobileViT-XXS": {
+      "architecture": "mobilevit_xxs",
+      "parameters_millions": 0.963222
+    }
+  },
+  "datasets": {
+    "PlantVillage": {
+      "images": 54305,
+      "classes": 38
+    },
+    "PlantDoc": {
+      "images": 2578,
+      "classes": 28
+    }
+  }
+}

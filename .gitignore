@@ -1,4 +1,24 @@
-*.pt
+# Python
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# System
 .DS_Store
+
+# Environment
+.env
+
+# Model checkpoints: ignore all by default
+*.pt
+
+# Include only final application models
+!models/mobilenetv3_small_100_final_seed1.pt
+!models/mobilevit_xxs_final_seed0.pt
+
+# Test image
+test_leaf.jpg
