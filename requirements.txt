@@ -4,7 +4,13 @@ scipy
 matplotlib
 optuna
 scikit-learn
-# training only (Kaggle):
-# torch
-# torchvision
-# timm
+torch
+torchvision
+timm
+streamlit
+fastapi
+uvicorn
+python-multipart
+pillow
+requests
+plotly
